@@ -1,4 +1,4 @@
-Welcome to the PassTask3.1 wiki!
+Welcome to the Stardew Valley wiki!
 
 Our team members: 
 * Mohammad Umar Ashraf 
@@ -6,4 +6,4 @@ Our team members:
 * Yong Wei Ting
 * Stephanie Liu Ying Mei
 
-The game that our team choose is:
+The game that our team choose is: **Stardew Valley**
