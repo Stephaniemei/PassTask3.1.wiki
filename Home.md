@@ -21,6 +21,8 @@ The game that our team choose is: **Stardew Valley**
 * IOS logo.png iOS version:	1.4.5.153 (Updated January 21, 2021)
 * Android Icon.png Android version:	1.4.5.151 (Updated January 14, 2021)
 
+**VISUAL STYLE:**
 
+**AUDIO STYLE:**
 
 ## **ABOUT**
