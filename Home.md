@@ -1,7 +1,8 @@
-[[/images/logo.png| height = 350px]]
 # **Welcome to the Stardew Valley wiki!**
 
-Our team members: 
+[[/images/logo.png| height = 350px]]
+
+# **Our team members:**
 * Mohammad Umar Ashraf 
 
 * Angeline Chia Siew Khin
@@ -32,3 +33,4 @@ Our team members:
 **AUDIO STYLE:**
 
 ## **ABOUT**
+
