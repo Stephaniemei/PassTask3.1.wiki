@@ -7,4 +7,5 @@ Our team members:
 * Stephanie Liu Ying Mei
 
 The game that our team choose is: **Stardew Valley**
-[[/images/stardew-valley.jpg]]
+
+[[/images/stardew-valley.jpg| height = 350px]]
