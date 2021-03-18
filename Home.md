@@ -10,6 +10,8 @@ The game that our team choose is: **Stardew Valley**
 
 [[/images/stardew-valley.jpg| height = 350px]]
 
+# **OVERVIEW**
+
 **PLATFORMS:**
 * Computer version:	1.5.4 (Updated January 22, 2021)
 * PS4 logo.png PS4 version:	1.5.4.1 (Updated February 15, 2021)
@@ -18,6 +20,7 @@ The game that our team choose is: **Stardew Valley**
 * PS Vita logo.png PS Vita version:	1.02 (Updated June 20, 2018)
 * IOS logo.png iOS version:	1.4.5.153 (Updated January 21, 2021)
 * Android Icon.png Android version:	1.4.5.151 (Updated January 14, 2021)
+
 
 
 ## **ABOUT**
