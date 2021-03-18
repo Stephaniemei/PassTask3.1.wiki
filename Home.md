@@ -29,6 +29,7 @@
 * Android Icon.png Android version:	1.4.5.151 (Updated January 14, 2021)
 
 **VISUAL STYLE:**
+pixel art style 
 
 **AUDIO STYLE:**
 
