@@ -9,3 +9,5 @@ Our team members:
 The game that our team choose is: **Stardew Valley**
 
 [[/images/stardew-valley.jpg| height = 350px]]
+
+## **ABOUT**
