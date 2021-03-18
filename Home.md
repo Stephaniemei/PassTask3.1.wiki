@@ -1,4 +1,5 @@
 # **Welcome to the Stardew Valley wiki!**
+[[/images/logo.png| height = 350px]]
 
 Our team members: 
 * Mohammad Umar Ashraf 
