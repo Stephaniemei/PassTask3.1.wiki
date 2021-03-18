@@ -33,4 +33,4 @@
 **AUDIO STYLE:**
 
 ## **ABOUT**
-Stardew Valley is a farming simulation game, where the player are a young folk inherited an old farm from the grandfather. The player must set out to fix up and improve the farm. The player will have to plant crops, raise animals and collect resources in order to live a better life.
+Stardew Valley is a farming simulation game, where the player is a young folk inherited an old farm from the grandfather. The player must set out to fix up and improve the farm. The player will have to plant crops, raise animals and collect resources in order to live a better life.
