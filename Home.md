@@ -7,3 +7,22 @@ Our team members:
 * Stephanie Liu Ying Mei
 
 The game that our team choose is: **Stardew Valley**
+
+[[/images/stardew-valley.jpg| height = 350px]]
+
+# **OVERVIEW**
+
+**PLATFORMS:**
+* Computer version:	1.5.4 (Updated January 22, 2021)
+* PS4 logo.png PS4 version:	1.5.4.1 (Updated February 15, 2021)
+* Xbox One Logo.png XBox One version:	1.5.4.1 (Updated February 15, 2021)
+* Nintendo Switch Logo.png Switch version:	1.5.4.1 (Updated March 4, 2021)
+* PS Vita logo.png PS Vita version:	1.02 (Updated June 20, 2018)
+* IOS logo.png iOS version:	1.4.5.153 (Updated January 21, 2021)
+* Android Icon.png Android version:	1.4.5.151 (Updated January 14, 2021)
+
+**VISUAL STYLE:**
+
+**AUDIO STYLE:**
+
+## **ABOUT**
