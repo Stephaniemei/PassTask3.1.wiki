@@ -31,7 +31,7 @@ The game is design in pixel art style
 
 [[/images/farm_day.png| height = 350px]]
 
-The visual art style of the farm in Stardew Valley game
+The visual art style of the farm in Stardew Valley game.
 
 [[/images/snow.jpg| height = 350px]]
 
