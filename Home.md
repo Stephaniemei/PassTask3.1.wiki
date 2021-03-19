@@ -96,3 +96,7 @@ The original soundtrack included 70 songs
 * Festival BGM
 
 * Character's theme BGM
+
+* Environment BGM
+
+* Dungeon BGM
