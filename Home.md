@@ -63,3 +63,12 @@ Allow customization options, such as character Appearance, Gender, Name, Farm Na
 * Animal Preference determines which pet will arrive on the farm later.
 
 ## **Assets**
+Assets that needed in Stardew Valley game:
+Playable Characters 
+Non-Playable Characters
+Animals
+Monsters
+Environment
+Tilesets
+Minigames
+Miscellaneous
