@@ -121,6 +121,44 @@ At the start of the game, player have to choose the type of farm that they want 
 
 * [[/images/41px-Beach_Farm_Map_Icon.png| height = 12px]] **The Beach Farm:** Suitable for player who like plenty of open space and proficient at fishing.
 
+**Television**
+
+The television is available in player's farmhouse when beginning the game. There are variety of channels with content that changes daily. Players on the standard map start with a Budget TV, and players on non-standard maps start with a Floor TV. Player can later purchase a Plasma TV (an upgraded television set with a bigger screen) for Robin's carpenter shop.
+
+[[/images/TVprogram.png| height = 150px]]
+
+**Types of TV Channels:**
+
+**1. Weather Report**
+
+[[/images/Weather_Report.png| height = 150px]]
+
+Predicts the weather for the next day. Knowing about an upcoming rainy day is useful since crops will not need watering then.
+
+**2. Fortune Teller**
+
+[[/images/Fortune_Teller.png| height = 150px]]
+
+Tells the player what the player's luck will be like today.
+
+**3. Livin' Off The Land**
+
+[[/images/Livin'_Off_The_Land.png| height = 150px]]
+
+Is a channel that plays every Monday and Thursday, which gives the player a tip related to farming, fishing, foraging or town life.
+
+**4. The Queen of Sauce**
+
+[[/images/Queen_of_Sauce.png| height = 150px]]
+
+Teaches the player cooking recipes.
+
+**5. F.I.B.S.**
+
+[[/images/F.I.B.S..png| height = 150px]]
+
+This channel will unlocked after player completing Pam's special order "The Strong Stuff". It provides information about the current season's fishing opportunities including species, time, weather requirement and location.
+
 ## **Assets**
 **Assets that are needed in Stardew Valley game:**
 
