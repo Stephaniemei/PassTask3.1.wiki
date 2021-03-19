@@ -67,34 +67,32 @@ Allow customization options, such as character Appearance, Gender, Name, Farm Na
 
 **1. Images**
 
- * Playable Characters 
+* Playable Characters 
 
-    * Non-Playable Characters
+* Non-Playable Characters
 
-    * Animals
+* Animals
 
-    * Monsters
+* Monsters
 
-    * Environment
+* Environment
 
-    * Tilesets
+* Tilesets
 
-    * Minigames
+* Minigames
 
-    * Miscellaneous
+* Miscellaneous
 
 **2. Sounds**
-   
-
 
 The Stardew Valley Official Soundtrack(OST) is composed by ConcernedApe.
 
 The original soundtrack included 70 songs
 
-Event Music BGM
+* Event Music BGM
 
-Town/Village BGM
+* Town/Village BGM
 
-Festival BGM
+* Festival BGM
 
-Character's theme BGM
+* Character's theme BGM
