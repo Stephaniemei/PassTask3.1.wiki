@@ -38,6 +38,9 @@ The visual art style of the farm in Stardew Valley game
 This is the visual art style during winter season in the game.
 
 **AUDIO STYLE:**
+MX - Music
+SFX - Sound effect
+BG - Background
 
 ## **ABOUT**
 Stardew Valley is a farming simulation game, where the player is a young folk who inherited an old farm from the grandfather. Armed with hand-me-down tools and a few coins. The player must set out to fix up and improve the farm. The player will have to plant crops, raise animals and collect resources in order to live a better life.
