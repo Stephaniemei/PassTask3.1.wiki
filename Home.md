@@ -1,6 +1,6 @@
 # **Welcome to the Stardew Valley wiki!**
 
-# **Our team members:**
+## **Our team members:**
 * Mohammad Umar Ashraf 
 
 * Angeline Chia Siew Khin
