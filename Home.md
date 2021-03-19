@@ -48,7 +48,18 @@ This is the visual art style during winter season in the game.
 ## **ABOUT**
 Stardew Valley is a farming simulation game, where the player is a young folk who inherited an old farm from the grandfather. Armed with hand-me-down tools and a few coins. The player must set out to fix up and improve the farm. The player will have to plant crops, raise animals and collect resources in order to live a better life.
 
-## **Rules of Stardew Valley**
+## **RULES**
 **Character Creation**
+
+[[/images/Character_creation_menu.png| height = 300px]]
+
+Allow customization options, such as character Appearance, Gender, Name, Farm Name, Favorite Thing and Animal Preference.
+* There are 2 genders, 24 skin tones, 73 hair styles, 112 shirts, 4 pants, 20 accessories and 6 animals (3 cats and 3 dogs) to chose from.
+
+* The villagers will refer to player's matching the case player insert their name in. For example, if player insert all lowercase, the first letter will not be corrected to uppercase. (confirmed on mobile iOS only)
+
+* Gender does not affect in-game marriage.
+
+* Animal Preference determines which pet will arrive on the farm later.
 
 ## **Assets**
