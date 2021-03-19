@@ -1,15 +1,56 @@
 # [[/images/Stardew Valley - Chicken Brown.png| height = 30px]] **Welcome to the Stardew Valley wiki!**
 
+[[/images/logo.png| height = 350px]]
+
 ## [[/images/Journey of the Prairie King.png| height = 30px]] **Our team members:**
-* Mohammad Umar Ashraf 
 
-* Angeline Chia Siew Khin
+**Mohammad Umar Ashraf** 
 
-* Yong Wei Ting
+[[/images/profile.png| height = 150px]]
 
-* Stephanie Liu Ying Mei
+**Age:** 
 
+**Course:** 
 
+**Email:** 
+
+***
+
+**Angeline Chia Siew Khin**
+
+[[/images/profile.png| height = 150px]]
+
+**Age:** 
+
+**Course:** 
+
+**Email:** 
+
+***
+
+**Yong Wei Ting**
+
+[[/images/profile.png| height = 150px]]
+
+**Age:** 
+
+**Course:** 
+
+**Email:** 
+
+***
+
+**Stephanie Liu Ying Mei**
+
+[[/images/profile.png| height = 150px]]
+
+**Age:** 21
+
+**Course:** Computer Science
+
+**Email:** 101215591@students.swinburne.edu.my
+
+***
 
 ### The game that our team choose is: **Stardew Valley**
 
