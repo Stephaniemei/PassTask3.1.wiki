@@ -50,3 +50,5 @@ Stardew Valley is a farming simulation game, where the player is a young folk wh
 
 ## **Rules of Stardew Valley**
 **Character Creation**
+
+## **Assets**
