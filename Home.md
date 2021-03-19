@@ -15,7 +15,7 @@
 
 [[/images/stardew-valley.jpg| height = 350px]]
 
-# [[/images/Stardew Valley - Cat.png| height = 50px]] **OVERVIEW**
+# [[/images/Stardew Valley - Cat.png| height = 30px]] **OVERVIEW**
 
 **PLATFORMS:**
 * Computer version:	1.5.4 (Updated January 22, 2021)
