@@ -65,9 +65,9 @@ Allow customization options, such as character Appearance, Gender, Name, Farm Na
 ## **Assets**
 **Assets that are needed in Stardew Valley game:**
 
-**1. Images:**
+**1. Images**
 
-    * Playable Characters 
+ * Playable Characters 
 
     * Non-Playable Characters
 
@@ -83,7 +83,9 @@ Allow customization options, such as character Appearance, Gender, Name, Farm Na
 
     * Miscellaneous
 
-2. Sounds: 
+**2. Sounds**
+   
+
 
 The Stardew Valley Official Soundtrack(OST) is composed by ConcernedApe.
 
