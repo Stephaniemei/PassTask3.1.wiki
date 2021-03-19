@@ -39,7 +39,7 @@ This is the visual art style during winter season in the game.
 
 **AUDIO STYLE:**
 
-* MX - Music
+* MX - Relaxing Music
 
 * SFX - Sound effect
 
