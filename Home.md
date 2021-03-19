@@ -1,6 +1,6 @@
-# **Welcome to the Stardew Valley wiki!**
+# [[/images/Stardew Valley - Chicken Brown.png| height = 30px]] **Welcome to the Stardew Valley wiki!**
 
-## **Our team members:**
+## [[/images/Journey of the Prairie King.png| height = 30px]] **Our team members:**
 * Mohammad Umar Ashraf 
 
 * Angeline Chia Siew Khin
@@ -15,7 +15,7 @@
 
 [[/images/stardew-valley.jpg| height = 350px]]
 
-# **OVERVIEW**
+# [[/images/Stardew Valley - Cat.png| height = 50px]] **OVERVIEW**
 
 **PLATFORMS:**
 * Computer version:	1.5.4 (Updated January 22, 2021)
@@ -27,7 +27,13 @@
 * Android Icon.png Android version:	1.4.5.151 (Updated January 14, 2021)
 
 **VISUAL STYLE:**
-pixel art style 
+The game is design in pixel art style 
+
+[[/images/farm_day.png| height = 350px]]
+
+The visual style of the farm in Stardew Valley game
+
+[[/images/snow.jpg| height = 350px]]
 
 **AUDIO STYLE:**
 
