@@ -181,7 +181,7 @@ This channel will unlocked after player completing Pam's special order "The Stro
 * Miscellaneous
 
 
-**2. Sounds effects/music: **
+**2. Sounds effects/music**
 
 The Stardew Valley Official Soundtrack(OST) is composed by ConcernedApe.
 
@@ -202,11 +202,11 @@ The original soundtrack included 70 songs
 
 **3. Icons**
 
-* Artifact icon
+* [[/images/Nautilus_Fossil.png| height = 20px]] Artifact icon
 
-* Items Icon
+* [[/images/Pumpkin_Seeds.png| height = 20px]] Seeds Icon
 
-* Menu Icon
+* [[/images/Controls_Icon.png| height = 20px]] Controls Icon
 
 * [[/images/Animals_Icon.png| height = 20px]] Animals icon 
 
@@ -226,7 +226,7 @@ The original soundtrack included 70 songs
 
 * [[/images/Fish.png| height = 20px]] Fish icon
 
-* Furniture icon
+* [[/images/Furniture_Icon.png| height = 20px]]Furniture icon
 
 
 
