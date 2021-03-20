@@ -1,4 +1,4 @@
-# [[/images/Stardew Valley - Chicken Brown.png| height = 30px]] **Welcome to the Stardew Valley wiki!**
+# [[/images/Animals_Icon.png| height = 30px]] **Welcome to the Stardew Valley wiki!**
 
 [[/images/logo.png| height = 350px]]
 
@@ -180,6 +180,7 @@ This channel will unlocked after player completing Pam's special order "The Stro
 
 * Miscellaneous
 
+
 **2. Sounds effects/music: **
 
 The Stardew Valley Official Soundtrack(OST) is composed by ConcernedApe.
@@ -198,6 +199,7 @@ The original soundtrack included 70 songs
 
 * Dungeon BGM
 
+
 **3. Icons**
 
 * Artifact icon
@@ -208,7 +210,7 @@ The original soundtrack included 70 songs
 
 * [[/images/Animals_Icon.png| height = 20px]] Animals icon 
 
-* [[/images/Forest_Farm_Map_Icon.png| height = 20px]] All Seasons Icon
+* [[/images/All_Seasons_Icon.png| height = 20px]] All Seasons Icon
 
 * [[/images/Forest_Farm_Map_Icon.png| height = 20px]] Farm map Icon
 
@@ -216,13 +218,13 @@ The original soundtrack included 70 songs
 
 * [[/images/Artisan_Icon.png| height = 20px]] Artisan Icon
 
-* [[/images/All_Seasons_Icon.png| height = 20px]] Cooking Icon
+* [[/images/20160131200654!Cooking_Icon.png| height = 20px]] Cooking Icon
 
-* Farming icon
+* [[/images/Farming.png| height = 20px]] Farming icon
 
-* [[/images/All_Seasons_Icon.png| height = 20px]] Festival icon
+* [[/images/Festivals_Icon.png| height = 20px]] Festival icon
 
-* [[/images/Festivals_Icon.png| height = 20px]] Fish icon
+* [[/images/Fish.png| height = 20px]] Fish icon
 
 * Furniture icon
 
