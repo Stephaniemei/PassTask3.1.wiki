@@ -107,19 +107,19 @@ Allow customization options, such as character Appearance, Gender, Name, Farm Na
 
 At the start of the game, player have to choose the type of farm that they want and the farm cannot be changed once selected. All farm are capable of growing each type of crop, the main difference in each style is the layout and special features. There are 7 types of farms:
 
-* [[/images/41px-Standard_Farm_Map_Icon.png| height = 12px]] **The Standard Farm:** Simple design and suitable for beginner.
+* [[/images/41px-Standard_Farm_Map_Icon.png| height = 20px]] **The Standard Farm:** Simple design and suitable for beginner.
 
-* [[/images/41px-Riverland_Farm_Map_Icon.png| height = 12px]] **The Riverland Farm:** Has more fish than other types of farms.
+* [[/images/41px-Riverland_Farm_Map_Icon.png| height = 20px]] **The Riverland Farm:** Has more fish than other types of farms.
 
-* [[/images/41px-Forest_Farm_Map_Icon.png| height = 12px]] **The Forest Farm:** Packed with trees and may limit player's ability to farm at first.
+* [[/images/41px-Forest_Farm_Map_Icon.png| height = 20px]] **The Forest Farm:** Packed with trees and may limit player's ability to farm at first.
 
-* [[/images/41px-Hilltop_Farm_Map_Icon.png| height = 12px]] **The Hill-Top Farm:** Winding river that carves its way through player's farm.
+* [[/images/41px-Hilltop_Farm_Map_Icon.png| height = 20px]] **The Hill-Top Farm:** Winding river that carves its way through player's farm.
 
-* [[/images/41px-Wilderness_Farm_Map_Icon.png| height = 12px]] **The Wilderness Farm:** Basic plot of land with a dark twist.
+* [[/images/41px-Wilderness_Farm_Map_Icon.png| height = 20px]] **The Wilderness Farm:** Basic plot of land with a dark twist.
 
-* [[/images/41px-Four_Corners_Farm_Map_Icon.png| height = 12px]] **The Four Corners Farm:** Split up into four different discrete sections.
+* [[/images/41px-Four_Corners_Farm_Map_Icon.png| height = 20px]] **The Four Corners Farm:** Split up into four different discrete sections.
 
-* [[/images/41px-Beach_Farm_Map_Icon.png| height = 12px]] **The Beach Farm:** Suitable for player who like plenty of open space and proficient at fishing.
+* [[/images/41px-Beach_Farm_Map_Icon.png| height = 20px]] **The Beach Farm:** Suitable for player who like plenty of open space and proficient at fishing.
 
 **Television**
 
@@ -158,6 +158,84 @@ Teaches the player cooking recipes.
 [[/images/F.I.B.S..png| height = 150px]]
 
 This channel will unlocked after player completing Pam's special order "The Strong Stuff". It provides information about the current season's fishing opportunities including species, time, weather requirement and location.
+
+## **Events**
+
+**1. The Crop Fairy**
+
+[[/images/450px-Fairy.png| height = 150px]]
+
+**Rules**
+
+* 1% chance of the fairy event being choose.
+
+* After the players goes to bed, a cut scene will show a small fairy flying towards a patch of growing plants.
+
+* Help player to grows up all crops in a 5x5 area around the selected crop.
+
+**Image or Sound Needed**
+
+* [[/images/Fairy.png| height = 20px]] Fairy
+
+**2. The Witch**
+
+[[/images/RandomEventsTheWitchSlimeHutch.gif| height = 150px]] [[/images/RandomEventsTheWitchCoop.gif | height = 150px]]
+
+**Rules**
+
+* 1% chance of the witch event being choose.
+
+* The event randomly chooses one slime hutch(first GIF) or one coop(second GIF).
+
+* The event does nothing if no building is selected.
+
+* If a coop was selected, she leaves a Void Egg that can be incubated into a Void Chicken.
+
+* If a slime hutch was selected, she turns any slimes inside into black slimes.
+
+**Image or Sound Needed**
+
+* [[/images/Witch.png| height = 20px]] Witch
+
+* [[/images/Black_Slime.png| height = 20px]] Black Slime
+
+* [[/images/Void_Egg.png| height = 20px]] Void Egg
+
+* [[/images/Void_Chicken.png| height = 20px]] Void Chicken
+
+**3. Meteorite**
+
+[[/images/Meteorite_2.png| height = 150px]]
+
+**Rules**
+
+* 1% chance of the meteorite event being choose.
+
+* The event randomly chooses 3x3 area on the farm and check if there's a 2x2 area within that contains no water, placed objects that block movement, buildings, resource clumps or farm animal.
+
+* The event does nothing if no such 2x2 area is found.
+
+**Image or Sound Needed**
+
+* [[/images/images.jpg| height = 20px]] Meteorite
+
+* Unique Meteorite sound effect
+
+**4. Stone Owl**
+
+[[/images/s7rxejqd0bg11.png| height = 150px]]
+
+**Rules**
+
+* 0.5% chance of the stone owl event being choose.
+
+* A unique Stone Owl appears on a random tile of the farm.
+
+**Image or Sound Needed**
+
+* [[/images/Stone_Owl_Random.png| height = 20px]] Stone Owl
+
+* Owl sound effect
 
 ## **Assets**
 **Assets that are needed in Stardew Valley game:**
