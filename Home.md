@@ -90,7 +90,7 @@ This is the visual art style during winter season in the game.
 Stardew Valley is a farming simulation game, where the player is a young folk who inherited an old farm from the grandfather. Armed with hand-me-down tools and a few coins. The player must set out to fix up and improve the farm. The player will have to plant crops, raise animals and collect resources in order to live a better life.
 
 ## **RULES**
-**Character Creation**
+**1. Character Creation**
 
 [[/images/Character_creation_menu.png| height = 250px]]
 
@@ -103,7 +103,7 @@ Allow customization options, such as character Appearance, Gender, Name, Farm Na
 
 * Animal Preference determines which pet will arrive on the farm later.
 
-**Farm Map**
+**2. Farm Map**
 
 At the start of the game, player have to choose the type of farm that they want and the farm cannot be changed once selected. All farm are capable of growing each type of crop, the main difference in each style is the layout and special features. There are 7 types of farms:
 
@@ -121,7 +121,13 @@ At the start of the game, player have to choose the type of farm that they want 
 
 * [[/images/41px-Beach_Farm_Map_Icon.png| height = 20px]] **The Beach Farm:** Suitable for player who like plenty of open space and proficient at fishing.
 
-**Television**
+**3. Marriage**
+
+Marriage is a features in Stardew Valley. There are six eligible bachelors and six eligible bachelorettes. Same sex marriage is available. To marriage someone, player need to raise their friendship level to 10 by giving them their liked or loved gifts as well as given them a bouquet (can be bought at [[/images/Valley.png| height = 12px]] Pierre's store). Player must acquire a [[/images/Mermaid's_Pendant.png| height = 12px]] Mermaid Pendant from the [[/images/Images (1).jpg| height = 12px]] Old Mariner.
+
+[[/images/Marrying_haley.png| height = 200px]]
+
+**4. Television**
 
 The television is available in player's farmhouse when beginning the game. There are variety of channels with content that changes daily. Players on the standard map start with a Budget TV, and players on non-standard maps start with a Floor TV. Player can later purchase a Plasma TV (an upgraded television set with a bigger screen) for Robin's carpenter shop.
 
@@ -129,31 +135,31 @@ The television is available in player's farmhouse when beginning the game. There
 
 **Types of TV Channels:**
 
-**1. Weather Report**
+**(a) Weather Report**
 
 [[/images/Weather_Report.png| height = 150px]]
 
 Predicts the weather for the next day. Knowing about an upcoming rainy day is useful since crops will not need watering then.
 
-**2. Fortune Teller**
+**(b) Fortune Teller**
 
 [[/images/Fortune_Teller.png| height = 150px]]
 
 Tells the player what the player's luck will be like today.
 
-**3. Livin' Off The Land**
+**(c) Livin' Off The Land**
 
 [[/images/Livin'_Off_The_Land.png| height = 150px]]
 
 Is a channel that plays every Monday and Thursday, which gives the player a tip related to farming, fishing, foraging or town life.
 
-**4. The Queen of Sauce**
+**(d) The Queen of Sauce**
 
 [[/images/Queen_of_Sauce.png| height = 150px]]
 
 Teaches the player cooking recipes.
 
-**5. F.I.B.S.**
+**(e) F.I.B.S.**
 
 [[/images/F.I.B.S..png| height = 150px]]
 
