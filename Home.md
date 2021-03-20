@@ -164,21 +164,21 @@ This channel will unlocked after player completing Pam's special order "The Stro
 
 **1. Sprites/tiles**
 
-* Playable Characters 
+* [[/images/The_Player_Icon.png| height = 20px]] Playable Characters 
 
-* Non-Playable Characters
+* [[/images/Traveling_Cart_Icon.png| height = 20px]] Non-Playable Characters
 
-* Animals
+* [[/images/Animals_Icon.png| height = 20px]] Animals
 
-* Monsters
+* [[/images/Henchman_Icon.png| height = 20px]] Monsters
 
-* Environment
+* [[/images/StatusWindSpring.png| height = 20px]] Environment
 
-* Tilesets
+* [[/images/Furniture_Icon.png| height = 20px]] Tilesets
 
-* Minigames
+* [[/images/Journey of the Prairie King.png| height = 20px]] Minigames
 
-* Miscellaneous
+* [[/images/Cooking_Icon.png| height = 20px]] Miscellaneous
 
 
 **2. Sounds effects/music**
@@ -202,31 +202,19 @@ The original soundtrack included 70 songs
 
 **3. Icons**
 
-* [[/images/Nautilus_Fossil.png| height = 20px]] Artifact icon
+* [[/images/Controls_Icon.png| height = 20px]] Basics Icons
 
-* [[/images/Pumpkin_Seeds.png| height = 20px]] Seeds Icon
+* [[/images/All_Seasons_Icon.png| height = 20px]] Environment Icons
 
-* [[/images/Controls_Icon.png| height = 20px]] Controls Icon
+* [[/images/Marriage_Icon.png| height = 20px]] Gameplay Icons
 
-* [[/images/Animals_Icon.png| height = 20px]] Animals icon 
+* [[/images/Animals_Icon.png| height = 20px]] The Farm Icons 
 
-* [[/images/All_Seasons_Icon.png| height = 20px]] All Seasons Icon
+* [[/images/32px-Junimo_Icon.png| height = 20px]] The Valley Icons
 
-* [[/images/Forest_Farm_Map_Icon.png| height = 20px]] Farm map Icon
+* [[/images/Furniture_Icon.png| height = 20px]] Item Icons
 
-* [[/images/Marriage_Icon.png| height = 20px]] Marriage Icon
 
-* [[/images/Artisan_Icon.png| height = 20px]] Artisan Icon
-
-* [[/images/20160131200654!Cooking_Icon.png| height = 20px]] Cooking Icon
-
-* [[/images/Farming.png| height = 20px]] Farming icon
-
-* [[/images/Festivals_Icon.png| height = 20px]] Festival icon
-
-* [[/images/Fish.png| height = 20px]] Fish icon
-
-* [[/images/Furniture_Icon.png| height = 20px]]Furniture icon
 
 
 
