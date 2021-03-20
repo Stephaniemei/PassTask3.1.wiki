@@ -162,7 +162,7 @@ This channel will unlocked after player completing Pam's special order "The Stro
 ## **Assets**
 **Assets that are needed in Stardew Valley game:**
 
-**1. Images**
+**1. Sprites/tiles**
 
 * Playable Characters 
 
@@ -180,7 +180,7 @@ This channel will unlocked after player completing Pam's special order "The Stro
 
 * Miscellaneous
 
-**2. Sounds**
+**2. Sounds effects/music: **
 
 The Stardew Valley Official Soundtrack(OST) is composed by ConcernedApe.
 
@@ -197,3 +197,34 @@ The original soundtrack included 70 songs
 * Environment BGM
 
 * Dungeon BGM
+
+**3. Icons**
+
+* Artifact icon
+
+* Items Icon
+
+* Menu Icon
+
+* Animals icon
+
+* All Seasons Icon
+
+* Farm map Icon
+
+* Marriage Icon
+
+* Artisan Icon
+
+* Cooking Icon
+
+* Farming icon
+
+* Festival icon
+
+* Fish icon
+
+* Furniture icon
+
+
+
