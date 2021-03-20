@@ -206,23 +206,23 @@ The original soundtrack included 70 songs
 
 * Menu Icon
 
-* Animals icon
+* [[/images/Animals_Icon.png| height = 20px]] Animals icon 
 
-* All Seasons Icon
+* [[/images/Forest_Farm_Map_Icon.png| height = 20px]] All Seasons Icon
 
-* Farm map Icon
+* [[/images/Forest_Farm_Map_Icon.png| height = 20px]] Farm map Icon
 
-* Marriage Icon
+* [[/images/Marriage_Icon.png| height = 20px]] Marriage Icon
 
-* Artisan Icon
+* [[/images/Artisan_Icon.png| height = 20px]] Artisan Icon
 
-* Cooking Icon
+* [[/images/All_Seasons_Icon.png| height = 20px]] Cooking Icon
 
 * Farming icon
 
-* Festival icon
+* [[/images/All_Seasons_Icon.png| height = 20px]] Festival icon
 
-* Fish icon
+* [[/images/Festivals_Icon.png| height = 20px]] Fish icon
 
 * Furniture icon
 
