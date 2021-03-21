@@ -89,7 +89,7 @@ This is the visual art style during winter season in the game.
 ## **ABOUT**
 Stardew Valley is a farming simulation game, where the player is a young folk who inherited an old farm from the grandfather. Armed with hand-me-down tools and a few coins. The player must set out to fix up and improve the farm. The player will have to plant crops, raise animals and collect resources in order to live a better life.
 
-## **RULES**
+## **Gameplay**
 **1. Character Creation**
 
 [[/images/Character_creation_menu.png| height = 250px]]
@@ -164,6 +164,18 @@ Teaches the player cooking recipes.
 [[/images/F.I.B.S..png| height = 150px]]
 
 This channel will unlocked after player completing Pam's special order "The Strong Stuff". It provides information about the current season's fishing opportunities including species, time, weather requirement and location.
+
+**5. Time**
+
+In Stardew Valley, each day is 20 hours, from 6am to 2am the next day and each hour is 60 minutes. Time passes in 10 minute intervals. Each interval equates to about 7 seconds in real-time. There are 7 days per week. An hour of the game consumes 43 second of real-time, a day consumes 14 minutes 20 seconds from 6am to 2am, a week consumes about 99 minutes 40 seconds, a seasons consumes 326 minutes 20 seconds and one year consumes 1605 minutes 20 seconds.
+
+[[/images/Time.jpg| height = 150px]]
+
+**6. Skills**
+
+In Stardew Valley, skills will have a base level and can be improved temporarily by wearing accessories or eating food. Skills can be leveled up to 10. Each level up gives a new crafting or cooking recipe or other abilities. Talents are gained at level 5 and 10. They provide small perks towards each skill. The player can track their current level of each skill in the menu.
+
+[[/images/Skills.png| height = 150px]]
 
 ## **Events**
 
