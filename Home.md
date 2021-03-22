@@ -258,6 +258,8 @@ In Stardew Valley, skills will have a base level and can be improved temporarily
 ## **Assets**
 **Assets that are needed in Stardew Valley game:**
 
+**IMAGES**
+
 **1. Sprites/tiles**
 
 * [[/images/The_Player_Icon.png| height = 20px]] Playable Characters 
@@ -276,8 +278,21 @@ In Stardew Valley, skills will have a base level and can be improved temporarily
 
 * [[/images/Cooking_Icon.png| height = 20px]] Miscellaneous
 
+**2. Icons**
 
-**2. Sounds effects/music**
+* [[/images/Controls_Icon.png| height = 20px]] Basics Icons
+
+* [[/images/All_Seasons_Icon.png| height = 20px]] Environment Icons
+
+* [[/images/Marriage_Icon.png| height = 20px]] Gameplay Icons
+
+* [[/images/Animals_Icon.png| height = 20px]] The Farm Icons 
+
+* [[/images/32px-Junimo_Icon.png| height = 20px]] The Valley Icons
+
+* [[/images/Furniture_Icon.png| height = 20px]] Item Icons
+
+**3. Sounds effects/music**
 
 The Stardew Valley Official Soundtrack(OST) is composed by ConcernedApe.
 
@@ -294,21 +309,6 @@ The original soundtrack included 70 songs
 * Environment BGM
 
 * Dungeon BGM
-
-
-**3. Icons**
-
-* [[/images/Controls_Icon.png| height = 20px]] Basics Icons
-
-* [[/images/All_Seasons_Icon.png| height = 20px]] Environment Icons
-
-* [[/images/Marriage_Icon.png| height = 20px]] Gameplay Icons
-
-* [[/images/Animals_Icon.png| height = 20px]] The Farm Icons 
-
-* [[/images/32px-Junimo_Icon.png| height = 20px]] The Valley Icons
-
-* [[/images/Furniture_Icon.png| height = 20px]] Item Icons
 
 
 
