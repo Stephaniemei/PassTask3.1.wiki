@@ -292,7 +292,9 @@ In Stardew Valley, skills will have a base level and can be improved temporarily
 
 * [[/images/Furniture_Icon.png| height = 20px]] Item Icons
 
-**3. Sounds effects/music**
+SOUNDS
+
+**1. Sounds effects/music**
 
 The Stardew Valley Official Soundtrack(OST) is composed by ConcernedApe.
 
