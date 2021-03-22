@@ -292,7 +292,7 @@ In Stardew Valley, skills will have a base level and can be improved temporarily
 
 * [[/images/Furniture_Icon.png| height = 20px]] Item Icons
 
-SOUNDS
+**SOUNDS**
 
 **1. Sounds effects/music**
 
