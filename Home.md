@@ -260,7 +260,9 @@ In Stardew Valley, skills will have a base level and can be improved temporarily
 
 **IMAGES**
 
-**1. Sprites/tiles**
+**1. Farm Map**
+
+**2. Sprites/tiles**
 
 * [[/images/The_Player_Icon.png| height = 20px]] Playable Characters 
 
@@ -278,7 +280,7 @@ In Stardew Valley, skills will have a base level and can be improved temporarily
 
 * [[/images/Cooking_Icon.png| height = 20px]] Miscellaneous
 
-**2. Icons**
+**3. Icons**
 
 * [[/images/Controls_Icon.png| height = 20px]] Basics Icons
 
