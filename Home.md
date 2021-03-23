@@ -261,6 +261,19 @@ In Stardew Valley, skills will have a base level and can be improved temporarily
 **IMAGES**
 
 **1. Farm Map**
+* [[/images/41px-Standard_Farm_Map_Icon.png| height = 30px]] **The Standard Farm** 
+
+* [[/images/41px-Riverland_Farm_Map_Icon.png| height = 30px]] **The Riverland Farm** 
+
+* [[/images/41px-Forest_Farm_Map_Icon.png| height = 30px]] **The Forest Farm** 
+
+* [[/images/41px-Hilltop_Farm_Map_Icon.png| height = 30px]] **The Hill-Top Farm** 
+
+* [[/images/41px-Wilderness_Farm_Map_Icon.png| height = 30px]] **The Wilderness Farm** 
+
+* [[/images/41px-Four_Corners_Farm_Map_Icon.png| height = 30px]] **The Four Corners Farm** 
+
+* [[/images/41px-Beach_Farm_Map_Icon.png| height = 30px]] **The Beach Farm** 
 
 **2. Sprites/tiles**
 
@@ -292,7 +305,8 @@ In Stardew Valley, skills will have a base level and can be improved temporarily
 
 * [[/images/32px-Junimo_Icon.png| height = 20px]] The Valley Icons
 
-* [[/images/Furniture_Icon.png| height = 20px]] Item Icons
+* [[/images/Furniture_Icon.png| height = 20px]] Item Icons:
+
 
 **SOUNDS**
 
