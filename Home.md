@@ -6,8 +6,6 @@
 
 **Mohammad Umar Ashraf** 
 
-[[/images/profile.png| height = 150px]]
-
 **Age:** 
 
 **Course:** 
@@ -17,8 +15,6 @@
 ***
 
 **Angeline Chia Siew Khin**
-
-[[/images/profile.png| height = 150px]]
 
 **Age:** 
 
@@ -30,8 +26,6 @@
 
 **Yong Wei Ting**
 
-[[/images/profile.png| height = 150px]]
-
 **Age:** 21
 
 **Course:** Computer Science
@@ -41,8 +35,6 @@
 ***
 
 **Stephanie Liu Ying Mei**
-
-[[/images/profile.png| height = 150px]]
 
 **Age:** 21
 
