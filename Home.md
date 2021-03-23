@@ -20,11 +20,11 @@
 
 [[/images/profile.png| height = 150px]]
 
-**Age:** 
+**Age:** 20
 
-**Course:** 
+**Course:** Bachelor of Computer Science
 
-**Email:** 
+**Email:** 101224513@students.swinburne.edu.my
 
 ***
 
