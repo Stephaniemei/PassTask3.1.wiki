@@ -312,6 +312,308 @@ The original soundtrack included 70 songs
 
 * Dungeon BGM
 
+**TRACK LISTING:**
+
+* Stardew Valley Overture
+2:26
+
+* Cloud Country
+1:33
+
+* Grandpa's Theme
+1:05
+
+* Settling In
+1:51
+
+* Spring (It's A Big World Outside)
+3:59
+
+* Spring (The Valley Comes Alive)
+4:23
+
+* Spring (Wild Horseradish Jam)
+4:08
+
+* Pelican Town
+2:20
+
+* Flower Dance
+0:33
+
+* Fun Festival
+2:00
+
+* Distant Banjo
+1:54
+
+* A Glimpse Of The Other World (Wizard's Theme)
+1:48
+
+* Summer (Nature's Crescendo)
+3:31
+
+* Summer (The Sun Can Bend An Orange Sky)
+3:41
+
+* Summer (Tropicala)
+3:25
+
+* The Adventure Guild
+0:53
+
+* The Stardrop Saloon
+1:26
+
+* Luau Festival
+1:33
+
+* Dance Of The Moonlight Jellies
+1:53
+
+* Fall (The Smell Of Mushroom)
+3:36
+
+* Fall (Ghost Synth)
+2:40
+
+* Fall (Raven's Descent)
+2:52
+
+* The Library and Museum
+1:51
+
+* Stardew Valley Fair Theme
+1:56
+
+* Festival Game
+0:55
+
+* Spirit's Eve Festival
+2:08
+
+* Winter (Nocturne Of Ice)
+3:20
+
+* Winter (The Wind Can Be Still)
+2:54
+
+* Winter (Ancient)
+3:07
+
+* Winter Festival
+1:29
+
+* A Golden Star Is Born
+2:00
+
+* Country Shop
+1:07
+
+* Calico Desert
+2:11
+
+* Playful
+0:57
+
+* Buttercup Melody
+1:07
+
+* Pleasant Memory (Penny's Theme)
+1:03
+
+* Piano Solo (Elliott's Theme)
+0:28
+
+* Land Of Green And Gold (Leah's Theme)
+1:27
+
+* A Stillness In The Rain (Abigail's Melody)
+1:07
+
+* Starwatcher (Maru's Theme)
+1:42
+
+* A Sad Story (Alex's Theme)
+0:59
+
+* Pickle Jar Rag (Haley's Theme)
+1:08
+
+* Echos (Sebastian's Theme)
+0:46
+
+* Grapefruit Sky (Dr. Harvey's Theme)
+1:17
+
+* Alex's Keepsake
+0:44
+
+* Band Practice
+0:18
+
+* Sam's Band (Electronic)
+1:06
+
+* Sam's Band (Pop)
+1:07
+
+* Sam's Band (Bluegrass)
+1:05
+
+* Sam's Band (Heavy)
+1:04
+
+* A Dark Corner Of The Past
+0:40
+
+* Music Box Song
+1:17
+
+* Jaunty
+0:57
+
+* Violin Solo
+0:26
+
+* Wedding Celebration
+0:42
+
+* Mines (Crystal Bells)
+2:55
+
+* Mines (A Flicker In The Deep)
+1:28
+
+* Mines (Star Lumpy)
+1:47
+
+* Mines (Icicles)
+1:44
+
+* Mines (Marimba Of Frozen Bone)
+1:58
+
+* Mines (Cloth)
+1:49
+
+* Mines (Visitor To The Unknown)
+2:11
+
+* Mines (The Lava Dwellers)
+3:02
+
+* Mines (Magical Shoes)
+1:50
+
+* Mines (Danger!)
+1:55
+
+* In The Deep Woods
+2:09
+
+* Journey Of The Prairie King - Overworld
+1:47
+
+* Journey Of The Prairie King - The Outlaw
+1:09
+
+* Journey Of The Prairie King - Final Boss & Ending
+1:26
+
+* Load Game
+1:55
+
+* Shane's Theme
+1:15
+
+* Dreamscape
+1:02
+
+* Song Of Feathers (Emily's Theme)
+2:57
+
+* Emily Dance
+1:02
+
+* Night Market
+2:11
+
+* Submarine Theme
+2:07
+
+* Mermaid Song
+1:09
+
+* Sun Room (Alone With Relaxing Tea)
+1:45
+
+* Grapefruit Sky (Pasta Primavera Mix)
+1:28
+
+* The Happy Junimo Show Theme
+0:46
+
+* Movie Theater
+1:47
+
+* Crane Game
+0:31
+
+* Wumbus (Movie Theme)
+0:51
+
+* Exploring Our Vibrant World (Movie Theme)
+1:39
+
+* The Zuzu City Express (Movie Theme)
+0:33
+
+* Movie Theater (Closing Time)
+0:57
+
+* JunimoKart (Title Theme)
+1:39
+
+* JunimoKart (The Gem Sea Giant)
+2:03
+
+* JunimoKart (Slomp's Stomp)
+1:21
+
+* JunimoKart (Ghastly Galleon)
+1:25
+
+* JunimoKart (Glowshroom Grotto)
+2:05
+
+* Ginger Island
+2:40
+
+* Professor Snail's Radio
+1:30
+
+* Volcano Mines (Molten Jelly)
+2:47
+
+* Volcano Mines (Forgotten World)
+2:51
+
+* Mystery Of The Caldera
+1:19
+
+* The Gourmand's Cave
+0:42
+
+* Pirate Theme
+1:04
+
+* Leo's Song
+1:41
+
+* Summit Celebration
+3:00
+
 
 
 
