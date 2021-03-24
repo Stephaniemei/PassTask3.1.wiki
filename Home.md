@@ -634,11 +634,41 @@ The original soundtrack included 70 songs
 
 ## **Game screens and flow**
 
-1. Game Flow
+Game Flow
 
 [[/images/stardewvalley_screenflow.jpg| height = 200px]]
 
 
-2. Main Menu
+Main Menu
 
 [[/images/main menu.jpeg| height = 200px]]
+
+
+Character Creation
+
+[[/images/character creation.png| height = 200px]]
+
+
+World Map
+
+[[/images/world map.jpg| height = 200px]]
+
+
+Farm Map
+
+[[/images/farm map.jpg| height = 200px]]
+
+
+Chop Trees
+
+[[/images/chop trees.jpg| height = 200px]]
+
+
+Collect Stone
+
+[[/images/collect stone.jpg| height = 200px]]
+
+
+Farming
+
+[[/images/farming.jpg| height = 200px]]
