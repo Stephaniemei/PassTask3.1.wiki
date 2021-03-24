@@ -633,6 +633,12 @@ The original soundtrack included 70 songs
 
 
 ## **Game screens and flow**
-[[/images/stardewvalley_screenflow.jpg]]
+
+1. Game Flow
+
+[[/images/stardewvalley_screenflow.jpg| height = 200px]]
 
 
+2. Main Menu
+
+[[/images/main menu.jpeg| height = 200px]]
