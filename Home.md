@@ -672,3 +672,13 @@ Collect Stone
 Farming
 
 [[/images/farming.jpg| height = 200px]]
+
+
+Adventure
+
+[[/images/adventure.jpg| height = 200px]]
+
+
+Social
+
+[[/images/social.png| height = 200px]]
