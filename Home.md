@@ -34,7 +34,7 @@
 
 **Age:** 21
 
-**Course:** Computer Science
+**Course:** Bachelor of Computer Science
 
 **Email:** 101219483@students.swinburne.edu.my
 
