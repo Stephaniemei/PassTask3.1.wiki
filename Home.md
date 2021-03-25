@@ -18,7 +18,7 @@
 
 **Angeline Chia Siew Khin**
 
-[[/images/profile.png| height = 230px| width= 160px]]
+[[/images/angeline.jpg| height = 150px]]
 
 **Age:** 20
 
