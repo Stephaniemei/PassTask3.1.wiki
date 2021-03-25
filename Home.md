@@ -30,7 +30,7 @@
 
 **Yong Wei Ting**
 
-[[/images/profile.png| height = 230px| width= 160px]]
+[[/images/weiting.png| height = 230px| width= 160px]]
 
 **Age:** 21
 
