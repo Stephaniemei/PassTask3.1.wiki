@@ -6,19 +6,19 @@
 
 **Mohammad Umar Ashraf** 
 
-[[/images/profile.png| height = 150px]]
+[[/images/profile.png| height = 230px| width= 160px]]
 
-**Age:** 
+**Age:** 25
 
-**Course:** 
+**Course:** Bachelor of Computer Science
 
-**Email:** 
+**Email:** 101233069@students.swinburne.edu.my
 
 ***
 
 **Angeline Chia Siew Khin**
 
-[[/images/profile.png| height = 150px]]
+[[/images/profile.png| height = 230px| width= 160px]]
 
 **Age:** 20
 
@@ -30,7 +30,7 @@
 
 **Yong Wei Ting**
 
-[[/images/profile.png| height = 150px]]
+[[/images/profile.png| height = 230px| width= 160px]]
 
 **Age:** 21
 
@@ -42,11 +42,11 @@
 
 **Stephanie Liu Ying Mei**
 
-[[/images/profile.png| height = 150px]]
+[[/images/member1.jpg| height = 230px| width= 160px]]
 
 **Age:** 21
 
-**Course:** Computer Science
+**Course:** Bachelor of Computer Science
 
 **Email:** 101215591@students.swinburne.edu.my
 
