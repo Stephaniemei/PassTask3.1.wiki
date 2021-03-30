@@ -6,7 +6,7 @@
 
 **Mohammad Umar Ashraf** 
 
-[[/images/profile.png| height = 230px| width= 160px]]
+[[/images/Umar.jpg| height = 230px| width= 160px]]
 
 **Age:** 25
 
