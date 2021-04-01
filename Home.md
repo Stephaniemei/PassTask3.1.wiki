@@ -686,4 +686,9 @@ Social
 ## **User Interface**
 
 [[/images/Weather_u.png| height = 200px ]]
+<<<<<<< HEAD
 [[/images/salad_u.png| height = 200px]]
+=======
+
+Here the object watches the weather report. 
+>>>>>>> e556914180275aed85ab5a3959929f78eceb6aa9
