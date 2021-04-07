@@ -42,7 +42,7 @@
 
 **Stephanie Liu Ying Mei**
 
-[[/images/member1.jpg| height = 230px| width= 160px]]
+[[/images/Stephanie.jpg| height = 230px| width= 160px]]
 
 **Age:** 21
 
